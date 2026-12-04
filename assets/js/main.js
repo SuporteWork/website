@@ -47,6 +47,12 @@
     });
   }
 
+  MOBILE_NAV_MQ.addEventListener('change', (event) => {
+    if (!event.matches) {
+      closeMobileNav();
+    }
+  });
+
   document.querySelectorAll('#navmenu a').forEach((link) => {
     link.addEventListener('click', () => {
       if (isMobileNav()) {
@@ -121,8 +127,10 @@
       if (position >= section.offsetTop && position <= section.offsetTop + section.offsetHeight) {
         document.querySelectorAll('.navmenu a.active').forEach((link) => link.classList.remove('active'));
         navmenulink.classList.add('active');
+        navmenulink.setAttribute('aria-current', 'location');
       } else {
         navmenulink.classList.remove('active');
+        navmenulink.removeAttribute('aria-current');
       }
     });
   }

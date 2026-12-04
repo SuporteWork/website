@@ -16,6 +16,20 @@
 
     <meta name="theme-color" content="#0a0a0a">
 
+    <!-- Google Tag Manager: iniciar cedo para registrar a navegação desde o carregamento -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0];
+            var j = d.createElement(s);
+            var dl = l !== 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-PMNS6S8H');
+    </script>
+
     <!-- Fonts -->
     <link rel="stylesheet"
         href="assets/vendor/google-fonts/google-fonts.css"
@@ -59,9 +73,9 @@
     <meta property="og:title" content="SuporteWork — Consultoria e Suporte em TI | São Paulo">
     <meta property="og:description"
         content="SuporteWork oferece suporte técnico, firewall corporativo, backup remoto e soluções de storage em São Paulo. Atendimento remoto e presencial. Peça um orçamento.">
-    <meta property="og:image" content="https://suporte.work/assets/img/og-image.webp">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://suporte.work/assets/img/hero-bg.webp">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1168">
     <meta property="og:image:alt" content="SuporteWork — Consultoria e Suporte em TI em São Paulo">
 
     <!-- Twitter -->
@@ -70,7 +84,7 @@
     <meta property="twitter:title" content="SuporteWork — Consultoria e Suporte em TI | São Paulo">
     <meta property="twitter:description"
         content="SuporteWork oferece suporte técnico, firewall corporativo, backup remoto e soluções de storage em São Paulo. Atendimento remoto e presencial. Peça um orçamento.">
-    <meta property="twitter:image" content="https://suporte.work/assets/img/og-image.webp">
+    <meta property="twitter:image" content="https://suporte.work/assets/img/hero-bg.webp">
 
     <script type="application/ld+json">
     {
@@ -82,7 +96,7 @@
           "name": "SuporteWork",
           "url": "https://suporte.work/",
           "logo": "https://suporte.work/assets/img/favicon.png",
-          "image": "https://suporte.work/assets/img/og-image.webp",
+          "image": "https://suporte.work/assets/img/hero-bg.webp",
           "description": "SuporteWork oferece consultoria e suporte em TI para empresas em São Paulo, incluindo Help Desk, Backup Remoto e Firewall.",
           "address": {
             "@type": "PostalAddress",
@@ -251,7 +265,7 @@
                                 data-typed-items="Virtualização de Servidores, Segurança de Dados, Backup na Nuvem, Firewall Corporativo, VPN Empresarial"></span>
                         </p>
                         <div class="social-links">
-                            <a href="https://help.suporte.work" target="_blank" rel="noopener noreferrer"
+                            <a href="https://chamado.suporte.work" target="_blank" rel="noopener noreferrer"
                                 class="hero-icon-link" data-tooltip="Abrir chamado"
                                 aria-label="Abrir chamado"><span class="bi bi-headset"
                                     aria-hidden="true"></span></a>
@@ -454,7 +468,7 @@
                 Todos os direitos reservados.
             </div>
             <div class="credits mt-2">
-                Designed by <a href="https://suporte.work/" target="_blank" rel="noopener noreferrer">SuporteWork</a>
+                Desenvolvido por <a href="https://suporte.work/" target="_blank" rel="noopener noreferrer">SuporteWork</a>
             </div>
         </div>
     </footer>
@@ -584,7 +598,6 @@
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
     <script src="assets/vendor/aos/aos.js" defer></script>
     <script src="assets/vendor/typed.js/typed.umd.min.js" defer></script>
-    <script src="assets/js/gtm.js" defer></script>
     <script src="assets/js/main.js" defer></script>
 </body>
 

@@ -278,7 +278,7 @@ section::before,
   padding: 0 5px 0 7px;
 }
 
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
 
   .navmenu a,
   .navmenu a:focus {
